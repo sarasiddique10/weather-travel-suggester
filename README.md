@@ -1,8 +1,7 @@
 # weather-travel-suggester
 
-# Weather Travel Suggester
 
-A JavaScript web app that compares weather conditions between two cities using the OpenWeather API and provides travel recommendations.
+A JavaScript web app that compares weather conditions between two cities using the OpenWeather API.
 
 ## Features
 - Real-time weather data using API
@@ -17,7 +16,7 @@ A JavaScript web app that compares weather conditions between two cities using t
 - OpenWeather API
 
 ## What I learned
-- Working with APIs
-- Asynchronous JavaScript (fetch, Promise.all)
+- With this project, I learnt my knowledge on how to implement APIs
+- I improved my abilities on HTML and Javascript as well as exploring CSS.
 - DOM manipulation
 - Error handling and user input validation
