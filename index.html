@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Travel Suggester</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2d6cdf;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    #error {
+      color: red;
+      margin-top: 10px;
+    }
+
+    #loading {
+      color: #555;
+      margin-top: 15px;
+    }
+
+    #weather h2 {
+      margin-top: 15px;
+    }
+
+    hr {
+      margin: 15px 0;
+      border: none;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Weather Travel Suggester</h1>
+
+    <p class="subtitle">
+      Compare the weather between two cities and receive a travel recommendation.
+    </p>
+
+    <div class="card">
+      <input type="text" id="city1" placeholder="Enter first city">
+      <input type="text" id="city2" placeholder="Enter second city">
+
+      <button onclick="compareWeather()">Compare Weather</button>
+
+      <p id="loading"></p>
+      <p id="error"></p>
+    </div>
+
+    <div class="card" id="weather"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
